@@ -19,6 +19,7 @@ public class SocialService {
     }
 
     public User saveUser(User user) {
+        user.getSocialProfile().setUser(user);
         return socialUserRepository.save(user);
     }
 }

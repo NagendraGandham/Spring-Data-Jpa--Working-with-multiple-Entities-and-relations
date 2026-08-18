@@ -20,4 +20,12 @@ public class Profile {
     @JoinColumn(name="social_user")
     @JsonIgnore
     private User user;
+
+
+    public void setUser(User user) {
+        this.user = user;
+        user.setSocialProfile(this);
+    }
+
+    private String description;
 }
